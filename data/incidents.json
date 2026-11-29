@@ -14728,5 +14728,30 @@
     "lat": 48.78355360369959,
     "lon": 9.217070441813725,
     "stop_tag": "Gaisburg"
+  },
+  {
+    "id": "inc-2018-04-19-001",
+    "event_date": "2018-04-19",
+    "event_time": null,
+    "location": "Haltestelle Wolfbusch, Stuttgart-Weilimdorf",
+    "event_type": "pedestrian_hit",
+    "other_party": "pedestrian",
+    "injuries": "severe",
+    "summary": "Am Donnerstag (19.04.2018) wurde ein 14-jähriger Junge an der Stadtbahnhaltestelle Wolfbusch in Stuttgart-Weilimdorf von einem Schienenschleifwagen (Gleiswartungsfahrzeug) überfahren und schwer verletzt.",
+    "sources": [
+      {
+        "url": "https://www.weilimdorf.de/nachricht/junge-von-schienenschleifwagen-an-der-haltestelle-wolfbusch-erfasst/",
+        "source_id": "weilimdorf_blaulicht",
+        "retrieved_at": "2026-11-29T22:23:03.693229Z"
+      }
+    ],
+    "event_time_estimate": null,
+    "location_tag": "Weilimdorf",
+    "line_tag": "Wartungsfahrzeuge",
+    "car_brand_tag": null,
+    "other_party_age": null,
+    "lat": 48.807786,
+    "lon": 9.10562,
+    "stop_tag": "Wolfbusch"
   }
 ]
