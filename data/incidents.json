@@ -14753,5 +14753,30 @@
     "lat": 48.807786,
     "lon": 9.10562,
     "stop_tag": "Wolfbusch"
+  },
+  {
+    "id": "inc-2020-06-15-001",
+    "event_date": "2020-06-15",
+    "event_time": null,
+    "location": "Vaihinger Straße, Stuttgart (genauer Abschnitt unbekannt)",
+    "event_type": "pedestrian_hit",
+    "other_party": "pedestrian",
+    "injuries": "fatal",
+    "summary": "Im Juni 2020 (genauer Tag unbekannt) wurde eine 72-jährige Fußgängerin beim Überqueren der Vaihinger Straße in Stuttgart von einer einfahrenden Stadtbahn erfasst und tödlich verletzt.",
+    "sources": [
+      {
+        "url": "https://www.weilimdorf.de/nachricht/unfallstatistik-2020-fuer-das-stadtgebiet-stuttgart/",
+        "source_id": "weilimdorf_blaulicht",
+        "retrieved_at": "2026-11-29T22:33:59.357588Z"
+      }
+    ],
+    "event_time_estimate": null,
+    "location_tag": "Stuttgart",
+    "line_tag": "Linie unbekannt",
+    "car_brand_tag": null,
+    "other_party_age": 72,
+    "lat": 48.727796,
+    "lon": 9.139247,
+    "stop_tag": "Vaihinger Straße"
   }
 ]
