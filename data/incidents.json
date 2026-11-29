@@ -14688,5 +14688,45 @@
     "lat": 48.789158,
     "lon": 9.195321,
     "stop_tag": "Stöckach"
+  },
+  {
+    "id": "inc-2026-11-28-001",
+    "event_date": "2026-11-28",
+    "event_time": "17:10",
+    "location": "Kreuzung Talstraße/Landhausstraße, Stuttgart-Ost",
+    "event_type": "collision",
+    "other_party": "car",
+    "injuries": "minor",
+    "summary": "Am Samstagabend (28.11.2026) kollidierte eine Stadtbahn der Linie U4 an der Kreuzung Tal-/Landhausstraße in Stuttgart-Ost mit einem Pkw, dessen 54-jährige Fahrerin vermutlich verbotswidrig links abgebogen war. Die Fahrerin wurde leicht verletzt, der Stadtbahnführer und die Fahrgäste blieben unverletzt; es entstand ein Schaden von mehreren Zehntausend Euro.",
+    "sources": [
+      {
+        "url": "https://www.presseportal.de/blaulicht/pm/110977/6399806",
+        "source_id": "polizei_stuttgart",
+        "retrieved_at": "2026-11-29T22:16:39.855793Z"
+      },
+      {
+        "url": "https://www.7aktuell.de/meldung/46407-frau_uebersieht_beim_verbotenen_wendemanoever_die_stadtbahn_u4_und_kracht_mit_ihr_zusammen",
+        "source_id": "aktuell7_bw",
+        "retrieved_at": "2026-11-29T22:16:39.855793Z"
+      },
+      {
+        "url": "https://www.stuttgarter-zeitung.de/lokales/stuttgart/polizeibericht/unfall-in-stuttgart-ost-auto-stoesst-beim-abbiegen-mit-stadtbahn-zusammen-hoher-schaden-79794505.html",
+        "source_id": "stuttgarter_zeitung_tags",
+        "retrieved_at": "2026-11-29T22:16:39.857802Z"
+      },
+      {
+        "url": "https://www.stuttgarter-nachrichten.de/lokales/stuttgart/unfall-in-stuttgart-ost-auto-stoesst-beim-abbiegen-mit-stadtbahn-zusammen-hoher-schaden-79794505.html",
+        "source_id": "stuttgarter_nachrichten_tags",
+        "retrieved_at": "2026-11-29T22:16:39.859429Z"
+      }
+    ],
+    "event_time_estimate": null,
+    "location_tag": "Stuttgart-Ost",
+    "line_tag": "U4",
+    "car_brand_tag": null,
+    "other_party_age": 54,
+    "lat": 48.78355360369959,
+    "lon": 9.217070441813725,
+    "stop_tag": "Gaisburg"
   }
 ]
