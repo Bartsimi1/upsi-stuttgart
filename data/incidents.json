@@ -493,6 +493,16 @@
         "url": "https://www.stuttgarter-zeitung.de/lokales/stuttgart/stadtbahnunfall-in-stuttgart-aus-stadtbahn-auf-gleise-geschleudert-opfer-schildern-schweren-unfall-79037207.html",
         "source_id": "stuttgarter_zeitung_tags",
         "retrieved_at": "2026-07-20T20:49:24.069367Z"
+      },
+      {
+        "url": "https://bahnblogstelle.com/239925/stadtbahn-unfall-in-stuttgart-fahrerin-eingeschlafen/",
+        "source_id": "bahnblogstelle_stadtbahn_tag",
+        "retrieved_at": "2026-11-29T22:39:41.103897Z"
+      },
+      {
+        "url": "https://bahnblogstelle.com/228854/anklage-erhoben-nach-stadtbahn-crash-mit-vielen-verletzten/",
+        "source_id": "bahnblogstelle_stadtbahn_tag",
+        "retrieved_at": "2026-07-23T12:38:22.178407Z"
       }
     ],
     "event_time_estimate": null,
@@ -638,6 +648,11 @@
         "url": "https://bahnblogstelle.com/227789/zwoelfjaehriger-nach-streit-von-stadtbahn-erfasst-und-toedlich-verletzt/",
         "source_id": "bahnblogstelle_stadtbahn_tag",
         "retrieved_at": "2026-07-23T12:39:50.881760Z"
+      },
+      {
+        "url": "https://bahnblogstelle.com/227966/kind-gegen-stadtbahn-gestossen-polizei-geht-von-unglueck-aus/",
+        "source_id": "bahnblogstelle_stadtbahn_tag",
+        "retrieved_at": "2026-11-29T22:39:54.480692Z"
       }
     ],
     "event_time_estimate": null,
@@ -2768,6 +2783,11 @@
         "url": "https://polizeiberichte-stuttgart.de/bericht/pol-s-staatsanwaltschaft-und-polizei-stuttgart-geben-bekannt-fahrgast-nach-sturz-in-der-stadtbahn-verstorben--zeugen-gesucht-_105636",
         "source_id": "polizeiberichte_stuttgart",
         "retrieved_at": "2026-07-17T21:48:50.693626Z"
+      },
+      {
+        "url": "https://bahnblogstelle.com/233453/78-jaehriger-stirbt-tage-nach-sturz-in-stuttgarter-stadtbahn/",
+        "source_id": "bahnblogstelle_stadtbahn_tag",
+        "retrieved_at": "2026-11-29T22:39:47.652358Z"
       }
     ],
     "event_time_estimate": null,
@@ -13040,31 +13060,6 @@
     "stop_tag": "Dobelstraße"
   },
   {
-    "id": "inc-2024-02-23-002",
-    "event_date": "2024-02-23",
-    "event_time": null,
-    "location": "Stuttgart-Wangen",
-    "event_type": "rear_end",
-    "other_party": "other_tram",
-    "injuries": "severe",
-    "summary": "Am 23. Februar 2024 fuhr eine Stadtbahn in Stuttgart-Wangen auf eine stehende andere Stadtbahn auf; dabei wurden 17 Menschen verletzt, darunter die Fahrerin der auffahrenden Bahn schwer. Gegen die 48-jährige SSB-Mitarbeiterin wurde nun wegen fahrlässiger Körperverletzung und fahrlässiger Gefährdung des Bahnverkehrs Anklage erhoben.",
-    "sources": [
-      {
-        "url": "https://bahnblogstelle.com/228854/anklage-erhoben-nach-stadtbahn-crash-mit-vielen-verletzten/",
-        "source_id": "bahnblogstelle_stadtbahn_tag",
-        "retrieved_at": "2026-07-23T12:38:22.178407Z"
-      }
-    ],
-    "event_time_estimate": null,
-    "location_tag": "Wangen",
-    "line_tag": "Linie unbekannt",
-    "car_brand_tag": null,
-    "other_party_age": null,
-    "lat": null,
-    "lon": null,
-    "stop_tag": null
-  },
-  {
     "id": "inc-2023-11-06-001",
     "event_date": "2023-11-06",
     "event_time": "21:00",
@@ -14048,6 +14043,16 @@
         "url": "https://www.stuttgarter-nachrichten.de/lokales/stuttgart/stoerung-im-stuttgarter-nahverkehr-auto-kollidiert-mit-stadtbahn-strecke-der-u12-unterbrochen-79546256.html",
         "source_id": "stuttgarter_nachrichten_tags",
         "retrieved_at": "2026-10-08T10:03:44.421117Z"
+      },
+      {
+        "url": "https://www.stuttgarter-zeitung.de/lokales/baden-wuerttemberg/schreckmoment-fuer-pop-band-tripkid-ein-taxi-flog-auf-uns-stuttgarter-musiker-in-stadtbahn-unfall-verwickelt-79554901.html",
+        "source_id": "stuttgarter_zeitung_tags",
+        "retrieved_at": "2026-11-29T22:40:01.393006Z"
+      },
+      {
+        "url": "https://www.stuttgarter-nachrichten.de/baden-wuerttemberg/schreckmoment-fuer-pop-band-tripkid-ein-taxi-flog-auf-uns-stuttgarter-musiker-in-stadtbahn-unfall-verwickelt-79554901.html",
+        "source_id": "stuttgarter_nachrichten_tags",
+        "retrieved_at": "2026-11-29T22:40:08.239318Z"
       }
     ],
     "event_time_estimate": null,
@@ -14343,6 +14348,11 @@
         "url": "https://www.presseportal.de/blaulicht/pm/110977/6375484",
         "source_id": "polizei_stuttgart",
         "retrieved_at": "2026-10-21T14:04:38.499687Z"
+      },
+      {
+        "url": "https://www.7aktuell.de/meldung/46002-volvo_von_stadtbahn_erfasst_und_weggeschleudert__ndash__fahrerin_verletzt",
+        "source_id": "aktuell7_bw",
+        "retrieved_at": "2026-11-29T22:40:14.882039Z"
       }
     ],
     "event_time_estimate": null,
