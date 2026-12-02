@@ -14818,6 +14818,21 @@
         "url": "https://www.stuttgarter-nachrichten.de/lokales/stuttgart/unfall-in-stuttgart-mitte-mitsubishi-kollidiert-mit-stadtbahn-polizei-sucht-zeugen-79807754.html",
         "source_id": "stuttgarter_nachrichten_tags",
         "retrieved_at": "2026-12-02T10:03:09.341519Z"
+      },
+      {
+        "url": "https://www.presseportal.de/blaulicht/pm/110977/6402301",
+        "source_id": "polizei_stuttgart",
+        "retrieved_at": "2026-12-02T14:03:09.742620Z"
+      },
+      {
+        "url": "https://www.tag24.de/justiz/zeugenaufruf/rote-ampel-missachtet-autofahrer-kracht-in-stadtbahn-polizei-sucht-zeugen-3554299",
+        "source_id": "tag24_unfall_stuttgart",
+        "retrieved_at": "2026-12-02T14:03:09.743635Z"
+      },
+      {
+        "url": "https://newsflash24.de/blaulicht/baden-wuerttemberg/stuttgart-mitte-mitsubishi-kollidiert-mit-stadtbahn-am-berliner-platz-2/",
+        "source_id": "newsflash24_bw",
+        "retrieved_at": "2026-12-02T14:03:09.743635Z"
       }
     ],
     "event_time_estimate": null,
