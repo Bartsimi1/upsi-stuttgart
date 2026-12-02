@@ -14788,5 +14788,45 @@
     "lat": 48.727796,
     "lon": 9.139247,
     "stop_tag": "Vaihinger Straße"
+  },
+  {
+    "id": "inc-2026-12-01-001",
+    "event_date": "2026-12-01",
+    "event_time": "20:25",
+    "location": "Kreuzung Fritz-Elsas-Straße/Schloßstraße (Berliner Platz), Stuttgart-Mitte",
+    "event_type": "collision",
+    "other_party": "car",
+    "injuries": "none",
+    "summary": "Am Dienstagabend kollidierte in Stuttgart-Mitte ein 36-jähriger Mitsubishi-Fahrer an der Kreuzung Fritz-Elsas-Straße/Schloßstraße am Berliner Platz mit einer Stadtbahn der Linie U4. Laut Polizei hatte der Fahrer mutmaßlich eine rote Ampel missachtet. Verletzt wurde niemand.",
+    "sources": [
+      {
+        "url": "https://www.presseportal.de/blaulicht/pm/110977/6402038",
+        "source_id": "polizei_stuttgart",
+        "retrieved_at": "2026-12-02T10:03:03.791774Z"
+      },
+      {
+        "url": "https://newsflash24.de/blaulicht/baden-wuerttemberg/stuttgart-mitte-mitsubishi-kollidiert-mit-stadtbahn-am-berliner-platz/",
+        "source_id": "newsflash24_bw",
+        "retrieved_at": "2026-12-02T10:03:03.792778Z"
+      },
+      {
+        "url": "https://www.stuttgarter-zeitung.de/lokales/stuttgart/unfall-in-stuttgart-mitte-mitsubishi-kollidiert-mit-stadtbahn-polizei-sucht-zeugen-79807754.html",
+        "source_id": "stuttgarter_zeitung_tags",
+        "retrieved_at": "2026-12-02T10:03:03.792778Z"
+      },
+      {
+        "url": "https://www.stuttgarter-nachrichten.de/lokales/stuttgart/unfall-in-stuttgart-mitte-mitsubishi-kollidiert-mit-stadtbahn-polizei-sucht-zeugen-79807754.html",
+        "source_id": "stuttgarter_nachrichten_tags",
+        "retrieved_at": "2026-12-02T10:03:09.341519Z"
+      }
+    ],
+    "event_time_estimate": null,
+    "location_tag": "Stuttgart-Mitte",
+    "line_tag": "U4",
+    "car_brand_tag": "Mitsubishi",
+    "other_party_age": null,
+    "lat": 48.77645101004921,
+    "lon": 9.169682031547637,
+    "stop_tag": "Berliner Platz (Hohe Straße)"
   }
 ]
