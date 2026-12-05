@@ -14843,5 +14843,35 @@
     "lat": 48.77645101004921,
     "lon": 9.169682031547637,
     "stop_tag": "Berliner Platz (Hohe Straße)"
+  },
+  {
+    "id": "inc-2026-12-05-001",
+    "event_date": "2026-12-05",
+    "event_time": "18:55",
+    "location": "Böblinger Straße, Stuttgart",
+    "event_type": "collision",
+    "other_party": "car",
+    "injuries": "none",
+    "summary": "Am Samstagabend kollidierte gegen 18.55 Uhr ein Auto in der Böblinger Straße in Stuttgart mit einer Stadtbahn; verletzt wurde niemand. Die Strecke der U14 zwischen den Haltestellen Engelboldstraße und Heslach Vogelrain war bis etwa 19.15 Uhr unterbrochen.",
+    "sources": [
+      {
+        "url": "https://www.stuttgarter-zeitung.de/lokales/stuttgart/stoerung-in-stuttgart-stadtbahnunfall-strecke-der-stadtbahnlinie-u14-kurzzeitig-unterbrochen-79821935.html",
+        "source_id": "stuttgarter_zeitung_tags",
+        "retrieved_at": "2026-12-05T20:02:32.899686Z"
+      },
+      {
+        "url": "https://www.stuttgarter-nachrichten.de/lokales/stuttgart/stoerung-in-stuttgart-stadtbahnunfall-strecke-der-stadtbahnlinie-u14-kurzzeitig-unterbrochen-79821935.html",
+        "source_id": "stuttgarter_nachrichten_tags",
+        "retrieved_at": "2026-12-05T20:02:32.900688Z"
+      }
+    ],
+    "event_time_estimate": null,
+    "location_tag": "Stuttgart",
+    "line_tag": "U14",
+    "car_brand_tag": null,
+    "other_party_age": null,
+    "lat": 48.763920108593,
+    "lon": 9.16641128671981,
+    "stop_tag": null
   }
 ]
