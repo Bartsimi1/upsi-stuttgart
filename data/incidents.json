@@ -14873,5 +14873,45 @@
     "lat": 48.763920108593,
     "lon": 9.16641128671981,
     "stop_tag": null
+  },
+  {
+    "id": "inc-2026-12-05-002",
+    "event_date": "2026-12-05",
+    "event_time": "11:15",
+    "location": "Haltestelle Stöckach, Stuttgart-Ost",
+    "event_type": "other",
+    "other_party": "pedestrian",
+    "injuries": "minor",
+    "summary": "Am Samstag, 05.12.2026, gegen 11.15 Uhr musste der 55-jährige Fahrer einer in Richtung Heslach anfahrenden Stadtbahn der Linie U1 an der Haltestelle Stöckach eine Gefahrenbremsung einleiten, weil ein unbekannter Fußgänger unachtsam die Gleise überquerte. Dabei stürzten ein 75-jähriger Mann sowie zwei 62 und 78 Jahre alte Frauen in der Bahn. Die drei Fahrgäste wurden leicht verletzt und vorsorglich in ein Krankenhaus gebracht.",
+    "sources": [
+      {
+        "url": "https://www.stuttgarter-zeitung.de/lokales/stuttgart/polizeibericht/unfall-in-stuttgart-ost-stadtbahnfahrer-bremst-abrupt-drei-fahrgaeste-verletzt-79827696.html",
+        "source_id": "stuttgarter_zeitung_tags",
+        "retrieved_at": "2026-12-07T14:03:40.617620Z"
+      },
+      {
+        "url": "https://www.stuttgarter-nachrichten.de/lokales/stuttgart/unfall-in-stuttgart-ost-stadtbahnfahrer-bremst-abrupt-drei-fahrgaeste-verletzt-79827696.html",
+        "source_id": "stuttgarter_nachrichten_tags",
+        "retrieved_at": "2026-12-07T14:03:40.618626Z"
+      },
+      {
+        "url": "https://newsflash24.de/blaulicht/baden-wuerttemberg/stuttgart-ost-drei-fahrgaeste-bei-gefahrenbremsung-verletzt/",
+        "source_id": "newsflash24_bw",
+        "retrieved_at": "2026-12-07T14:03:40.618626Z"
+      },
+      {
+        "url": "https://www.presseportal.de/blaulicht/pm/110977/6405205",
+        "source_id": "polizei_stuttgart",
+        "retrieved_at": "2026-12-07T14:03:40.618626Z"
+      }
+    ],
+    "event_time_estimate": null,
+    "location_tag": "Stuttgart-Ost",
+    "line_tag": "U1",
+    "car_brand_tag": null,
+    "other_party_age": null,
+    "lat": 48.789158,
+    "lon": 9.195321,
+    "stop_tag": "Stöckach"
   }
 ]
