@@ -14903,6 +14903,11 @@
         "url": "https://www.presseportal.de/blaulicht/pm/110977/6405205",
         "source_id": "polizei_stuttgart",
         "retrieved_at": "2026-12-07T14:03:40.618626Z"
+      },
+      {
+        "url": "https://bahnblogstelle.com/267912/auto-kollidiert-mit-strassenbahn-pkw-stoesst-mit-museumseisenbahn-zusammen-fahrgaeste-bei-gefahrenbremsung-verletzt/",
+        "source_id": "bahnblogstelle_stadtbahn_tag",
+        "retrieved_at": "2026-12-08T06:02:48.760699Z"
       }
     ],
     "event_time_estimate": null,
