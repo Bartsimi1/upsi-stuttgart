@@ -1027,5 +1027,12 @@
     "text_de": "2019 flog die NASA-Sonde New Horizons am Himmelskörper Arrokoth vorbei – dem bis dahin am weitesten entfernten Objekt, das ein Raumschiff je besucht hat.",
     "text_en": "In 2019, NASA's New Horizons probe flew past Arrokoth, the most distant object ever visited by a spacecraft.",
     "wikipedia_url": "https://en.wikipedia.org/wiki/486958_Arrokoth"
+  },
+  "01-02": {
+    "month_day": "01-02",
+    "year": 1860,
+    "text_de": "1860 verkündete der französische Mathematiker Urbain Le Verrier die angebliche Entdeckung des Planeten Vulkan – den es, wie sich später zeigte, gar nicht gibt.",
+    "text_en": "In 1860, French mathematician Urbain Le Verrier announced the supposed discovery of a planet called Vulcan, which, as it later turned out, doesn't actually exist.",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Vulcan_(hypothetical_planet)"
   }
 }
