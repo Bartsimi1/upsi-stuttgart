@@ -14927,7 +14927,7 @@
     "event_type": "collision",
     "other_party": "car",
     "injuries": "minor",
-    "summary": "Am 17. Dezember 2026 kollidierte gegen 8.45 Uhr nahe der Haltestelle Giebel in Stuttgart-Weilimdorf ein mutmaßlich verbotswidrig abbiegendes Auto mit einer Stadtbahn. Eine Person in der Stadtbahn wurde leicht verletzt, die Linie U6 war zwischen Rastatter Straße und Gerlingen zeitweise unterbrochen.",
+    "summary": "Am 17. Dezember 2026 stieß zwischen etwa 8.40 und 8.45 Uhr auf der Engelbergstraße nahe der Haltestelle Giebel in Stuttgart-Weilimdorf der mutmaßlich verbotswidrig abbiegende Ford eines 52-Jährigen mit einer in gleicher Richtung fahrenden Stadtbahn der Linie U6 zusammen. Eine 54-jährige Passagierin der Stadtbahn wurde leicht verletzt. Der Verkehr der U6 war zwischen Rastatter Straße und Gerlingen etwa zwei Stunden unterbrochen.",
     "sources": [
       {
         "url": "https://www.stuttgarter-zeitung.de/lokales/stuttgart/stoerung-in-stuttgart-unfall-strecke-der-stadtbahnlinie-u6-unterbrochen-79867943.html",
@@ -14938,12 +14938,22 @@
         "url": "https://www.stuttgarter-nachrichten.de/lokales/stuttgart/stoerung-in-stuttgart-unfall-strecke-der-stadtbahnlinie-u6-unterbrochen-79867943.html",
         "source_id": "stuttgarter_nachrichten_tags",
         "retrieved_at": "2026-12-17T10:03:47.493211Z"
+      },
+      {
+        "url": "https://newsflash24.de/blaulicht/baden-wuerttemberg/stuttgart-weilimdorf-zusammenstoss-zwischen-fiat-und-stadtbahn/",
+        "source_id": "newsflash24_bw",
+        "retrieved_at": "2026-12-17T16:10:03.282897Z"
+      },
+      {
+        "url": "https://www.weilimdorf.de/nachricht/zusammenstoss-mit-stadtbahn-in-weilimdorf-feuerwehr-muss-unfallzug-in-form-bringen/",
+        "source_id": "weilimdorf_blaulicht",
+        "retrieved_at": "2026-12-17T16:10:03.283895Z"
       }
     ],
     "event_time_estimate": null,
     "location_tag": "Giebel",
     "line_tag": "U6",
-    "car_brand_tag": null,
+    "car_brand_tag": "Ford",
     "other_party_age": null,
     "lat": 48.802698,
     "lon": 9.088132,
