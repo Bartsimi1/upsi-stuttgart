@@ -14948,5 +14948,40 @@
     "lat": 48.802698,
     "lon": 9.088132,
     "stop_tag": "Giebel"
+  },
+  {
+    "id": "inc-2026-12-16-001",
+    "event_date": "2026-12-16",
+    "event_time": "19:15",
+    "location": "Kurz vor der Haltestelle Bergheimer Hof, Stuttgart-Weilimdorf",
+    "event_type": "other",
+    "other_party": "none",
+    "injuries": "minor",
+    "summary": "Am 16. Dezember 2026 gegen 19.15 Uhr bremste eine Stadtbahn der Linie U6 in Richtung Gerlingen, gesteuert von einem 62-jährigen Fahrer, kurz vor der Haltestelle Bergheimer Hof wegen eines unbekannten Kindes im Gleisbereich stark ab. Dabei stürzte eine 62-jährige Frau in der Bahn, wurde leicht verletzt und kam in ein Krankenhaus. Das Kind blieb unverletzt und wurde von einer unbekannten Frau aus dem Gleisbereich gezogen. Die Polizei sucht Zeugen.",
+    "sources": [
+      {
+        "url": "https://newsflash24.de/blaulicht/baden-wuerttemberg/stuttgart-weilimdorf-fahrgast-stuerzt-in-stadtbahn-der-linie-u6/",
+        "source_id": "newsflash24_bw",
+        "retrieved_at": "2026-12-17T12:05:39.891841Z"
+      },
+      {
+        "url": "https://www.stuttgarter-nachrichten.de/lokales/stuttgart/unfall-in-weilimdorf-stadtbahnfahrer-bremst-wegen-kind-im-gleis-62-jaehrige-in-u6-verletzt-79869070.html",
+        "source_id": "stuttgarter_nachrichten_tags",
+        "retrieved_at": "2026-12-17T12:05:39.891841Z"
+      },
+      {
+        "url": "https://www.weilimdorf.de/nachricht/fahrgast-bei-stadtbahnunfall-leicht-verletzt-zeugen-gesucht/",
+        "source_id": "weilimdorf_blaulicht",
+        "retrieved_at": "2026-12-17T12:05:39.892843Z"
+      }
+    ],
+    "event_time_estimate": null,
+    "location_tag": "Weilimdorf",
+    "line_tag": "U6",
+    "car_brand_tag": null,
+    "other_party_age": null,
+    "lat": 48.804185,
+    "lon": 9.10112,
+    "stop_tag": "Bergheimer Hof"
   }
 ]
