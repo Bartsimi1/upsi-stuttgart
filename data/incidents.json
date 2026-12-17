@@ -14948,6 +14948,11 @@
         "url": "https://www.weilimdorf.de/nachricht/zusammenstoss-mit-stadtbahn-in-weilimdorf-feuerwehr-muss-unfallzug-in-form-bringen/",
         "source_id": "weilimdorf_blaulicht",
         "retrieved_at": "2026-12-17T16:10:03.283895Z"
+      },
+      {
+        "url": "https://www.presseportal.de/blaulicht/pm/110977/6412545",
+        "source_id": "polizei_stuttgart",
+        "retrieved_at": "2026-12-17T20:04:38.743653Z"
       }
     ],
     "event_time_estimate": null,
@@ -14983,6 +14988,11 @@
         "url": "https://www.weilimdorf.de/nachricht/fahrgast-bei-stadtbahnunfall-leicht-verletzt-zeugen-gesucht/",
         "source_id": "weilimdorf_blaulicht",
         "retrieved_at": "2026-12-17T12:05:39.892843Z"
+      },
+      {
+        "url": "https://www.presseportal.de/blaulicht/pm/110977/6412340",
+        "source_id": "polizei_stuttgart",
+        "retrieved_at": "2026-12-17T20:04:38.743653Z"
       }
     ],
     "event_time_estimate": null,
