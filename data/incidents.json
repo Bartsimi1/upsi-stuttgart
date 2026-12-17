@@ -14918,5 +14918,35 @@
     "lat": 48.789158,
     "lon": 9.195321,
     "stop_tag": "Stöckach"
+  },
+  {
+    "id": "inc-2026-12-17-001",
+    "event_date": "2026-12-17",
+    "event_time": "08:45",
+    "location": "Nahe Haltestelle Giebel, Stuttgart-Weilimdorf",
+    "event_type": "collision",
+    "other_party": "car",
+    "injuries": "minor",
+    "summary": "Am 17. Dezember 2026 kollidierte gegen 8.45 Uhr nahe der Haltestelle Giebel in Stuttgart-Weilimdorf ein mutmaßlich verbotswidrig abbiegendes Auto mit einer Stadtbahn. Eine Person in der Stadtbahn wurde leicht verletzt, die Linie U6 war zwischen Rastatter Straße und Gerlingen zeitweise unterbrochen.",
+    "sources": [
+      {
+        "url": "https://www.stuttgarter-zeitung.de/lokales/stuttgart/stoerung-in-stuttgart-unfall-strecke-der-stadtbahnlinie-u6-unterbrochen-79867943.html",
+        "source_id": "stuttgarter_zeitung_tags",
+        "retrieved_at": "2026-12-17T10:03:47.492181Z"
+      },
+      {
+        "url": "https://www.stuttgarter-nachrichten.de/lokales/stuttgart/stoerung-in-stuttgart-unfall-strecke-der-stadtbahnlinie-u6-unterbrochen-79867943.html",
+        "source_id": "stuttgarter_nachrichten_tags",
+        "retrieved_at": "2026-12-17T10:03:47.493211Z"
+      }
+    ],
+    "event_time_estimate": null,
+    "location_tag": "Giebel",
+    "line_tag": "U6",
+    "car_brand_tag": null,
+    "other_party_age": null,
+    "lat": 48.802698,
+    "lon": 9.088132,
+    "stop_tag": "Giebel"
   }
 ]
