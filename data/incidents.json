@@ -14993,6 +14993,11 @@
         "url": "https://www.presseportal.de/blaulicht/pm/110977/6412340",
         "source_id": "polizei_stuttgart",
         "retrieved_at": "2026-12-17T20:04:38.743653Z"
+      },
+      {
+        "url": "https://www.stuttgarter-zeitung.de/lokales/stuttgart/unfall-in-weilimdorf-stadtbahnfahrer-bremst-wegen-kind-im-gleis-62-jaehrige-in-u6-verletzt-79869070.html",
+        "source_id": "stuttgarter_zeitung_tags",
+        "retrieved_at": "2026-12-18T10:03:27.957937Z"
       }
     ],
     "event_time_estimate": null,
