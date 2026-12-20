@@ -15008,5 +15008,35 @@
     "lat": 48.804185,
     "lon": 9.10112,
     "stop_tag": "Bergheimer Hof"
+  },
+  {
+    "id": "inc-2026-12-19-001",
+    "event_date": "2026-12-19",
+    "event_time": "20:10",
+    "location": "Einmündung Schmidener Straße/Niedernauer Straße, Stuttgart-Bad Cannstatt",
+    "event_type": "collision",
+    "other_party": "car",
+    "injuries": "none",
+    "summary": "Am Samstagabend, dem 19. Dezember 2026, gegen 20.10 Uhr bog eine 48-jährige Autofahrerin mit ihrem Renault von der Niedernauer Straße nach rechts in die Schmidener Straße in Stuttgart-Bad Cannstatt ein und übersah dabei eine von links kommende, vorfahrtsberechtigte Stadtbahn der Linie U2 in Richtung Teinacher Straße, sodass es zur Kollision kam. Weder die Autofahrerin noch der 61-jährige Stadtbahnführer oder seine zwölf Fahrgäste wurden verletzt. Es entstand ein Schaden von mehreren Zehntausend Euro, und das nicht mehr fahrbereite Auto musste abgeschleppt werden.",
+    "sources": [
+      {
+        "url": "https://www.presseportal.de/blaulicht/pm/110977/6413619",
+        "source_id": "polizei_stuttgart",
+        "retrieved_at": "2026-12-20T06:03:07.854304Z"
+      },
+      {
+        "url": "https://newsflash24.de/blaulicht/baden-wuerttemberg/stuttgart-bad-cannstatt-zusammenstoss-zwischen-pkw-und-stadtbahn/",
+        "source_id": "newsflash24_bw",
+        "retrieved_at": "2026-12-20T06:03:07.855288Z"
+      }
+    ],
+    "event_time_estimate": null,
+    "location_tag": "Bad Cannstatt",
+    "line_tag": "U2",
+    "car_brand_tag": "Renault",
+    "other_party_age": 48,
+    "lat": null,
+    "lon": null,
+    "stop_tag": null
   }
 ]
