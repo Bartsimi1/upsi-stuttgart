@@ -15048,5 +15048,60 @@
     "lat": null,
     "lon": null,
     "stop_tag": null
+  },
+  {
+    "id": "inc-2026-12-19-002",
+    "event_date": "2026-12-19",
+    "event_time": "01:55",
+    "location": "Haltestelle Charlottenplatz, Stuttgart-Mitte",
+    "event_type": "other",
+    "other_party": "car",
+    "injuries": "none",
+    "summary": "In der Nacht auf Samstag, den 19. Dezember 2026, gegen 1.55 Uhr fuhr ein mutmaßlich betrunkener 39-jähriger VW-Fahrer an der Stadtbahnhaltestelle Olgaeck auf die Gleise und von dort mehrere Hundert Meter durch den Stadtbahntunnel, vorbei an der Haltestelle Charlottenplatz und am Hauptbahnhof. Zwischen Hauptbahnhof und Stadtbibliothek blieb er mit platten Reifen stecken. Zu dieser Zeit war kein Stadtbahnbetrieb, der Fahrer blieb unverletzt und es gab keinen Schaden an den Gleisen. Die Bergung durch Feuerwehr und SSB dauerte mehrere Stunden, ab 8.15 Uhr war die Strecke wieder frei. Ein Video der Fahrt (Heilbronner Kennzeichen) wurde im Netz viral. Kein Zusammenstoß mit einer Stadtbahn, als Kuriosität aufgenommen.",
+    "sources": [
+      {
+        "url": "https://www.tagesschau.de/inland/regional/badenwuerttemberg/auto-faehrt-durch-gleisbett-der-stuttgarter-stadtbahn-100.html",
+        "source_id": "tagesschau_manual",
+        "retrieved_at": "2026-12-20T10:38:11.585724Z"
+      },
+      {
+        "url": "https://www.stimme.de/bilder/auto-mit-heilbronner-kennzeichen-verirrt-sich-auf-gleise-bilder-von-der-stadtbahn-haltestelle-gal-149811/",
+        "source_id": "stimme_manual",
+        "retrieved_at": "2026-12-20T10:38:11.586716Z"
+      },
+      {
+        "url": "https://www.swr.de/swraktuell/baden-wuerttemberg/stuttgart/auto-faehrt-im-gleisbett-von-charlottenplatz-bis-hinter-hauptbahnhof-100.html",
+        "source_id": "swr_aktuell_bw",
+        "retrieved_at": "2026-12-20T10:39:40.249521Z"
+      },
+      {
+        "url": "https://newsflash24.de/blaulicht/baden-wuerttemberg/stuttgart-pkw-faehrt-am-olgaeck-in-stadtbahntunnel/",
+        "source_id": "newsflash24_bw",
+        "retrieved_at": "2026-12-20T10:39:40.249521Z"
+      },
+      {
+        "url": "https://newsflash24.de/blaulicht/baden-wuerttemberg/stuttgart-mitte-autofahrer-faehrt-in-stadtbahntunnel/",
+        "source_id": "newsflash24_bw",
+        "retrieved_at": "2026-12-20T10:39:40.249521Z"
+      },
+      {
+        "url": "https://www.presseportal.de/blaulicht/pm/110977/6413515",
+        "source_id": "polizei_stuttgart",
+        "retrieved_at": "2026-12-20T10:39:40.249521Z"
+      },
+      {
+        "url": "https://bahnblogstelle.com/268363/naechtliche-irrfahrt-pkw-bleibt-in-stuttgarter-stadtbahntunnel-stecken/",
+        "source_id": "bahnblogstelle_stadtbahn_tag",
+        "retrieved_at": "2026-12-20T10:39:40.249521Z"
+      }
+    ],
+    "event_time_estimate": null,
+    "location_tag": "Stuttgart-Mitte",
+    "line_tag": "Linie unbekannt",
+    "car_brand_tag": "VW",
+    "other_party_age": 39,
+    "lat": 48.77581,
+    "lon": 9.18298,
+    "stop_tag": "Charlottenplatz"
   }
 ]
