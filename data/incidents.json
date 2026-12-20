@@ -15028,6 +15028,16 @@
         "url": "https://newsflash24.de/blaulicht/baden-wuerttemberg/stuttgart-bad-cannstatt-zusammenstoss-zwischen-pkw-und-stadtbahn/",
         "source_id": "newsflash24_bw",
         "retrieved_at": "2026-12-20T06:03:07.855288Z"
+      },
+      {
+        "url": "https://www.stuttgarter-zeitung.de/lokales/stuttgart/unfall-in-stuttgart-auto-kollidiert-mit-stadtbahn-strecke-in-bad-cannstatt-kurzzeitig-gesperrt-79877717.html",
+        "source_id": "stuttgarter_zeitung_tags",
+        "retrieved_at": "2026-12-20T08:03:08.123776Z"
+      },
+      {
+        "url": "https://www.stuttgarter-nachrichten.de/lokales/stuttgart/unfall-in-stuttgart-auto-kollidiert-mit-stadtbahn-strecke-in-bad-cannstatt-kurzzeitig-gesperrt-79877717.html",
+        "source_id": "stuttgarter_nachrichten_tags",
+        "retrieved_at": "2026-12-20T08:03:08.124774Z"
       }
     ],
     "event_time_estimate": null,
