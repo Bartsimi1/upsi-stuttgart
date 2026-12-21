@@ -15038,6 +15038,11 @@
         "url": "https://www.stuttgarter-nachrichten.de/lokales/stuttgart/unfall-in-stuttgart-auto-kollidiert-mit-stadtbahn-strecke-in-bad-cannstatt-kurzzeitig-gesperrt-79877717.html",
         "source_id": "stuttgarter_nachrichten_tags",
         "retrieved_at": "2026-12-20T08:03:08.124774Z"
+      },
+      {
+        "url": "https://www.swr.de/swraktuell/baden-wuerttemberg/stuttgart/falschfahrer-stadtbahn-ssb-sicherheit-100.html",
+        "source_id": "swr_aktuell_bw",
+        "retrieved_at": "2026-12-21T20:02:54.723049Z"
       }
     ],
     "event_time_estimate": null,
