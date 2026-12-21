@@ -15053,11 +15053,11 @@
     "id": "inc-2026-12-19-002",
     "event_date": "2026-12-19",
     "event_time": "01:55",
-    "location": "Haltestelle Charlottenplatz, Stuttgart-Mitte",
+    "location": "Stadtbahntunnel nahe Haltestelle Charlottenplatz, Stuttgart-Mitte",
     "event_type": "other",
     "other_party": "car",
     "injuries": "none",
-    "summary": "In der Nacht auf Samstag, den 19. Dezember 2026, gegen 1.55 Uhr fuhr ein mutmaßlich betrunkener 39-jähriger VW-Fahrer an der Stadtbahnhaltestelle Olgaeck auf die Gleise und von dort mehrere Hundert Meter durch den Stadtbahntunnel, vorbei an der Haltestelle Charlottenplatz und am Hauptbahnhof. Zwischen Hauptbahnhof und Stadtbibliothek blieb er mit platten Reifen stecken. Zu dieser Zeit war kein Stadtbahnbetrieb, der Fahrer blieb unverletzt und es gab keinen Schaden an den Gleisen. Die Bergung durch Feuerwehr und SSB dauerte mehrere Stunden, ab 8.15 Uhr war die Strecke wieder frei. Ein Video der Fahrt (Heilbronner Kennzeichen) wurde im Netz viral. Kein Zusammenstoß mit einer Stadtbahn, aber aufgenommen, weil es mega lustig ist.",
+    "summary": "In der Nacht auf Samstag, den 19. Dezember 2026, gegen 1.55 Uhr fuhr ein mutmaßlich betrunkener 39-jähriger VW-Fahrer an der Stadtbahnhaltestelle Olgaeck auf die Gleise und von dort mehrere Hundert Meter über das Gleisbett durch den Stadtbahntunnel, vorbei an der Haltestelle Charlottenplatz und am Hauptbahnhof, bis er zwischen Hauptbahnhof und Stadtbibliothek mit platten Reifen stecken blieb. Zu dieser Zeit war kein Stadtbahnbetrieb, der Fahrer blieb unverletzt und an den Gleisen entstand kein Schaden. Die Bergung durch Feuerwehr und SSB dauerte mehrere Stunden, ab 8.15 Uhr war die Strecke wieder frei. Ein Video der Fahrt, auf dem ein Heilbronner Kennzeichen zu sehen ist, wurde im Netz viral; zu einem Zusammenstoß mit einer Stadtbahn kam es nicht, aufgenommen wurde der Vorfall dennoch, weil er mega lustig ist.",
     "sources": [
       {
         "url": "https://www.tagesschau.de/inland/regional/badenwuerttemberg/auto-faehrt-durch-gleisbett-der-stuttgarter-stadtbahn-100.html",
@@ -15103,6 +15103,11 @@
         "url": "https://www.swr.de/swraktuell/baden-wuerttemberg/stuttgart/auto-gleisbett-stadtbahn-fahrt-charlottenplatz-bis-hinter-hauptbahnhof-100.html",
         "source_id": "swr_aktuell_bw",
         "retrieved_at": "2026-12-20T12:02:32.832647Z"
+      },
+      {
+        "url": "https://www.swr.de/swraktuell/baden-wuerttemberg/stuttgart/interview-stadtbahn-auto-gleisbett-charlottenplatz-100.html",
+        "source_id": "swr_aktuell_bw",
+        "retrieved_at": "2026-12-21T18:02:56.200902Z"
       }
     ],
     "event_time_estimate": null,
@@ -15110,8 +15115,8 @@
     "line_tag": "Linie unbekannt",
     "car_brand_tag": "VW",
     "other_party_age": 39,
-    "lat": 48.77581,
-    "lon": 9.18298,
+    "lat": 48.775911,
+    "lon": 9.182935,
     "stop_tag": "Charlottenplatz"
   }
 ]
