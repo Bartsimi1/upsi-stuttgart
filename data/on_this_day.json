@@ -1097,5 +1097,12 @@
     "text_de": "1787 entdeckte der Astronom William Herschel zwei Uranusmonde, die sein Sohn John später Oberon und Titania nannte.",
     "text_en": "In 1787, astronomer William Herschel discovered two moons of Uranus, which his son John later named Oberon and Titania.",
     "wikipedia_url": "https://en.wikipedia.org/wiki/William_Herschel"
+  },
+  "01-12": {
+    "month_day": "01-12",
+    "year": 2007,
+    "text_de": "2007 erreichte der Komet McNaught seinen sonnennächsten Punkt und wurde zum hellsten Kometen seit über 40 Jahren.",
+    "text_en": "In 2007, Comet McNaught made its closest approach to the Sun and became the brightest comet seen in more than 40 years.",
+    "wikipedia_url": "https://en.wikipedia.org/wiki/Comet_McNaught"
   }
 }
