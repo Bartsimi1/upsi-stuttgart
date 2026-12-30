@@ -15128,5 +15128,35 @@
     "lat": 48.775911,
     "lon": 9.182935,
     "stop_tag": "Charlottenplatz"
+  },
+  {
+    "id": "inc-2026-12-30-001",
+    "event_date": "2026-12-30",
+    "event_time": "00:00",
+    "location": "Nürnberger Straße nahe Augsburger Platz, Stuttgart-Bad Cannstatt",
+    "event_type": "pedestrian_hit",
+    "other_party": "pedestrian",
+    "injuries": "unknown",
+    "summary": "In der Nacht von Dienstag auf Mittwoch wurde gegen Mitternacht in der Nürnberger Straße nahe dem Augsburger Platz eine Person von einer Stadtbahn der Linie U1 in Richtung Fellbach erfasst. Die verletzte Person wurde in eine Klinik gebracht; die Schwere der Verletzungen war zunächst unklar.",
+    "sources": [
+      {
+        "url": "https://www.stuttgarter-zeitung.de/lokales/stuttgart/unfall-in-stuttgart-person-in-der-nuernberger-strasse-von-stadtbahn-erfasst-79905893.html",
+        "source_id": "stuttgarter_zeitung_tags",
+        "retrieved_at": "2026-12-30T06:04:19.132910Z"
+      },
+      {
+        "url": "https://www.stuttgarter-nachrichten.de/lokales/stuttgart/unfall-in-stuttgart-person-in-der-nuernberger-strasse-von-stadtbahn-erfasst-79905893.html",
+        "source_id": "stuttgarter_nachrichten_tags",
+        "retrieved_at": "2026-12-30T06:04:19.132910Z"
+      }
+    ],
+    "event_time_estimate": null,
+    "location_tag": "Bad Cannstatt",
+    "line_tag": "U1",
+    "car_brand_tag": null,
+    "other_party_age": null,
+    "lat": 48.806886,
+    "lon": 9.236871,
+    "stop_tag": "Nürnberger Straße"
   }
 ]
