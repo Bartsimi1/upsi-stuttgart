@@ -15136,8 +15136,8 @@
     "location": "Nürnberger Straße nahe Augsburger Platz, Stuttgart-Bad Cannstatt",
     "event_type": "pedestrian_hit",
     "other_party": "pedestrian",
-    "injuries": "unknown",
-    "summary": "In der Nacht von Dienstag auf Mittwoch wurde gegen Mitternacht in der Nürnberger Straße nahe dem Augsburger Platz eine Person von einer Stadtbahn der Linie U1 in Richtung Fellbach erfasst. Die verletzte Person wurde in eine Klinik gebracht; die Schwere der Verletzungen war zunächst unklar.",
+    "injuries": "severe",
+    "summary": "In der Nacht auf Mittwoch wurde gegen Mitternacht eine 21-jährige Frau in der Nürnberger Straße nahe dem Augsburger Platz in Stuttgart-Bad Cannstatt von einer Stadtbahn der Linie U1 in Richtung Fellbach erfasst. Sie wurde dabei schwer verletzt und in ein Krankenhaus gebracht.",
     "sources": [
       {
         "url": "https://www.stuttgarter-zeitung.de/lokales/stuttgart/unfall-in-stuttgart-person-in-der-nuernberger-strasse-von-stadtbahn-erfasst-79905893.html",
@@ -15148,6 +15148,11 @@
         "url": "https://www.stuttgarter-nachrichten.de/lokales/stuttgart/unfall-in-stuttgart-person-in-der-nuernberger-strasse-von-stadtbahn-erfasst-79905893.html",
         "source_id": "stuttgarter_nachrichten_tags",
         "retrieved_at": "2026-12-30T06:04:19.132910Z"
+      },
+      {
+        "url": "https://www.tag24.de/stuttgart/unfall-stuttgart/strassenbahn-erfasst-frau-21-jaehrige-schwer-verletzt-3560839",
+        "source_id": "tag24_unfall_stuttgart",
+        "retrieved_at": "2026-12-30T10:08:56.824216Z"
       }
     ],
     "event_time_estimate": null,
